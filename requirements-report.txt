@@ -1,0 +1,4 @@
+# Optional report-generation dependencies; not part of the application runtime.
+Pillow
+python-docx
+reportlab

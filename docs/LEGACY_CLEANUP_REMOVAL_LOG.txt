@@ -1,0 +1,73 @@
+Cleanup completed: 2026-10-25T02:03:04.898668+05:30
+Backup: C:\Users\DELL\.codex\visualizations\2026\10\24\01a16f53-908d-72a1-aaae-4cabf4612767\network-anomaly-legacy-backup-20261025-020156
+Manifest: docs/LEGACY_CLEANUP_MANIFEST.csv
+Files removed after per-file SHA-256 and backup verification: 68 (76842929 bytes).
+
+assets/dashboard.png	160150 bytes	Unreferenced screenshots from the legacy dashboard/model UI; final app renders its own views and final report/deck use current generated data.
+assets/model_comparision.png	140856 bytes	Unreferenced screenshots from the legacy dashboard/model UI; final app renders its own views and final report/deck use current generated data.
+assets/run_detection_ae.png	74538 bytes	Unreferenced screenshots from the legacy dashboard/model UI; final app renders its own views and final report/deck use current generated data.
+assets/run_detection_if.png	87658 bytes	Unreferenced screenshots from the legacy dashboard/model UI; final app renders its own views and final report/deck use current generated data.
+configs/__init__.py	0 bytes	Legacy configuration imported only by the old src subpackages and notebooks; active code uses src/network_anomaly_detection/config.py.
+configs/config.py	3039 bytes	Legacy configuration imported only by the old src subpackages and notebooks; active code uses src/network_anomaly_detection/config.py.
+data/processed/label_encoders.joblib	1622 bytes	Legacy encoders, scaler, and NumPy matrix are unused; experiment reproducibility uses preserved data/raw plus artifacts/preprocessing/preprocessor.json.
+data/processed/scaler.joblib	2527 bytes	Legacy encoders, scaler, and NumPy matrix are unused; experiment reproducibility uses preserved data/raw plus artifacts/preprocessing/preprocessor.json.
+data/processed/x_scaled.npy	41319272 bytes	Legacy encoders, scaler, and NumPy matrix are unused; experiment reproducibility uses preserved data/raw plus artifacts/preprocessing/preprocessor.json.
+models/metrics/autoencoder_metrics.json	124 bytes	Legacy sklearn/TensorFlow model binaries and their old metrics are unused; current saved model and metrics are artifacts/model and artifacts/metrics.
+models/metrics/dbscan_metrics.json	97 bytes	Legacy sklearn/TensorFlow model binaries and their old metrics are unused; current saved model and metrics are artifacts/model and artifacts/metrics.
+models/metrics/isolation_forest_metrics.json	97 bytes	Legacy sklearn/TensorFlow model binaries and their old metrics are unused; current saved model and metrics are artifacts/model and artifacts/metrics.
+models/trained/autoencoder.keras	189513 bytes	Legacy sklearn/TensorFlow model binaries and their old metrics are unused; current saved model and metrics are artifacts/model and artifacts/metrics.
+models/trained/isolation_forest.joblib	950473 bytes	Legacy sklearn/TensorFlow model binaries and their old metrics are unused; current saved model and metrics are artifacts/model and artifacts/metrics.
+notebooks/01_dataset_loading.ipynb	93381 bytes	Obsolete original notebooks use legacy pipeline code; current training, evaluation, and demonstration are supported by scripts/, src/network_anomaly_detection/, the final report, and viva guide.
+notebooks/02_exploratory_data_analysis.ipynb	2814909 bytes	Obsolete original notebooks use legacy pipeline code; current training, evaluation, and demonstration are supported by scripts/, src/network_anomaly_detection/, the final report, and viva guide.
+notebooks/03_data_preprocessing.ipynb	81153 bytes	Obsolete original notebooks use legacy pipeline code; current training, evaluation, and demonstration are supported by scripts/, src/network_anomaly_detection/, the final report, and viva guide.
+notebooks/04_isolation_forest.ipynb	778794 bytes	Obsolete original notebooks use legacy pipeline code; current training, evaluation, and demonstration are supported by scripts/, src/network_anomaly_detection/, the final report, and viva guide.
+notebooks/05_dbscan.ipynb	281981 bytes	Obsolete original notebooks use legacy pipeline code; current training, evaluation, and demonstration are supported by scripts/, src/network_anomaly_detection/, the final report, and viva guide.
+notebooks/06_autoencoder.ipynb	395922 bytes	Obsolete original notebooks use legacy pipeline code; current training, evaluation, and demonstration are supported by scripts/, src/network_anomaly_detection/, the final report, and viva guide.
+notebooks/07_model_comparison.ipynb	56772 bytes	Obsolete original notebooks use legacy pipeline code; current training, evaluation, and demonstration are supported by scripts/, src/network_anomaly_detection/, the final report, and viva guide.
+notebooks/TEMPLATE.ipynb	6179 bytes	Obsolete original notebooks use legacy pipeline code; current training, evaluation, and demonstration are supported by scripts/, src/network_anomaly_detection/, the final report, and viva guide.
+outputs/plots/qa_explained_variance.html	4855810 bytes	Stale QA/PCA HTML is not generated or loaded by current scripts; current HTML charts are listed in docs/FINAL_AUDIT.md.
+outputs/plots/qa_metrics_bar.html	4856550 bytes	Stale QA/PCA HTML is not generated or loaded by current scripts; current HTML charts are listed in docs/FINAL_AUDIT.md.
+outputs/plots/qa_pca_2d.html	4861271 bytes	Stale QA/PCA HTML is not generated or loaded by current scripts; current HTML charts are listed in docs/FINAL_AUDIT.md.
+outputs/plots/qa_pca_3d.html	4863943 bytes	Stale QA/PCA HTML is not generated or loaded by current scripts; current HTML charts are listed in docs/FINAL_AUDIT.md.
+outputs/plots/qa_radar_chart.html	4855707 bytes	Stale QA/PCA HTML is not generated or loaded by current scripts; current HTML charts are listed in docs/FINAL_AUDIT.md.
+outputs/plots/test_pca_2d.html	4856195 bytes	Stale QA/PCA HTML is not generated or loaded by current scripts; current HTML charts are listed in docs/FINAL_AUDIT.md.
+results/ae_error.png	15393 bytes	Unreferenced plots from legacy detector/PCA experiments; current reproducible outputs are under outputs/plots.
+results/ae_pca.png	15776 bytes	Unreferenced plots from legacy detector/PCA experiments; current reproducible outputs are under outputs/plots.
+results/detected_attacks.png	29856 bytes	Unreferenced plots from legacy detector/PCA experiments; current reproducible outputs are under outputs/plots.
+results/isolation_forest_pca.png	60238 bytes	Unreferenced plots from legacy detector/PCA experiments; current reproducible outputs are under outputs/plots.
+src/dashboard/__init__.py	0 bytes	Legacy dashboard components superseded by app.py and src/network_anomaly_detection/dashboard; not imported by supported paths.
+src/dashboard/__pycache__/__init__.cpython-313.pyc	122 bytes	Legacy dashboard components superseded by app.py and src/network_anomaly_detection/dashboard; not imported by supported paths.
+src/dashboard/__pycache__/components.cpython-313.pyc	8689 bytes	Legacy dashboard components superseded by app.py and src/network_anomaly_detection/dashboard; not imported by supported paths.
+src/dashboard/__pycache__/theme.cpython-313.pyc	4016 bytes	Legacy dashboard components superseded by app.py and src/network_anomaly_detection/dashboard; not imported by supported paths.
+src/dashboard/components.py	6704 bytes	Legacy dashboard components superseded by app.py and src/network_anomaly_detection/dashboard; not imported by supported paths.
+src/dashboard/theme.py	3767 bytes	Legacy dashboard components superseded by app.py and src/network_anomaly_detection/dashboard; not imported by supported paths.
+src/data/__init__.py	0 bytes	Legacy pandas loader/preprocessor superseded by src/network_anomaly_detection/data and the JSON preprocessor artifact.
+src/data/__pycache__/__init__.cpython-313.pyc	117 bytes	Legacy pandas loader/preprocessor superseded by src/network_anomaly_detection/data and the JSON preprocessor artifact.
+src/data/__pycache__/dataset.cpython-313.pyc	5981 bytes	Legacy pandas loader/preprocessor superseded by src/network_anomaly_detection/data and the JSON preprocessor artifact.
+src/data/__pycache__/preprocessing.cpython-313.pyc	11401 bytes	Legacy pandas loader/preprocessor superseded by src/network_anomaly_detection/data and the JSON preprocessor artifact.
+src/data/dataset.py	4965 bytes	Legacy pandas loader/preprocessor superseded by src/network_anomaly_detection/data and the JSON preprocessor artifact.
+src/data/preprocessing.py	9370 bytes	Legacy pandas loader/preprocessor superseded by src/network_anomaly_detection/data and the JSON preprocessor artifact.
+src/evaluation/__init__.py	0 bytes	Legacy metric/comparison modules superseded by src/network_anomaly_detection/evaluation.
+src/evaluation/__pycache__/__init__.cpython-313.pyc	123 bytes	Legacy metric/comparison modules superseded by src/network_anomaly_detection/evaluation.
+src/evaluation/__pycache__/comparison.cpython-313.pyc	3120 bytes	Legacy metric/comparison modules superseded by src/network_anomaly_detection/evaluation.
+src/evaluation/__pycache__/metrics.cpython-313.pyc	3224 bytes	Legacy metric/comparison modules superseded by src/network_anomaly_detection/evaluation.
+src/evaluation/comparison.py	2902 bytes	Legacy metric/comparison modules superseded by src/network_anomaly_detection/evaluation.
+src/evaluation/metrics.py	3136 bytes	Legacy metric/comparison modules superseded by src/network_anomaly_detection/evaluation.
+src/models/__init__.py	0 bytes	Legacy Isolation Forest, DBSCAN, and autoencoder implementations superseded by the custom Decision Tree in src/network_anomaly_detection/models.
+src/models/__pycache__/__init__.cpython-313.pyc	119 bytes	Legacy Isolation Forest, DBSCAN, and autoencoder implementations superseded by the custom Decision Tree in src/network_anomaly_detection/models.
+src/models/__pycache__/autoencoder.cpython-313.pyc	10216 bytes	Legacy Isolation Forest, DBSCAN, and autoencoder implementations superseded by the custom Decision Tree in src/network_anomaly_detection/models.
+src/models/__pycache__/dbscan.cpython-313.pyc	5802 bytes	Legacy Isolation Forest, DBSCAN, and autoencoder implementations superseded by the custom Decision Tree in src/network_anomaly_detection/models.
+src/models/__pycache__/isolation_forest.cpython-313.pyc	6307 bytes	Legacy Isolation Forest, DBSCAN, and autoencoder implementations superseded by the custom Decision Tree in src/network_anomaly_detection/models.
+src/models/autoencoder.py	8698 bytes	Legacy Isolation Forest, DBSCAN, and autoencoder implementations superseded by the custom Decision Tree in src/network_anomaly_detection/models.
+src/models/dbscan.py	4727 bytes	Legacy Isolation Forest, DBSCAN, and autoencoder implementations superseded by the custom Decision Tree in src/network_anomaly_detection/models.
+src/models/isolation_forest.py	5115 bytes	Legacy Isolation Forest, DBSCAN, and autoencoder implementations superseded by the custom Decision Tree in src/network_anomaly_detection/models.
+src/utils/__init__.py	0 bytes	Legacy helpers are referenced only by legacy model modules; no supported path imports them.
+src/utils/__pycache__/__init__.cpython-313.pyc	118 bytes	Legacy helpers are referenced only by legacy model modules; no supported path imports them.
+src/utils/__pycache__/helpers.cpython-313.pyc	3257 bytes	Legacy helpers are referenced only by legacy model modules; no supported path imports them.
+src/utils/helpers.py	2314 bytes	Legacy helpers are referenced only by legacy model modules; no supported path imports them.
+src/visualization/__init__.py	0 bytes	Legacy PCA and dataframe Plotly helpers superseded by src/network_anomaly_detection/visualization and outputs/plots.
+src/visualization/__pycache__/__init__.cpython-313.pyc	126 bytes	Legacy PCA and dataframe Plotly helpers superseded by src/network_anomaly_detection/visualization and outputs/plots.
+src/visualization/__pycache__/pca.cpython-313.pyc	3814 bytes	Legacy PCA and dataframe Plotly helpers superseded by src/network_anomaly_detection/visualization and outputs/plots.
+src/visualization/__pycache__/plotly_plots.cpython-313.pyc	6420 bytes	Legacy PCA and dataframe Plotly helpers superseded by src/network_anomaly_detection/visualization and outputs/plots.
+src/visualization/pca.py	2904 bytes	Legacy PCA and dataframe Plotly helpers superseded by src/network_anomaly_detection/visualization and outputs/plots.
+src/visualization/plotly_plots.py	5559 bytes	Legacy PCA and dataframe Plotly helpers superseded by src/network_anomaly_detection/visualization and outputs/plots.

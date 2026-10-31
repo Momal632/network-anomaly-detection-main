@@ -1,0 +1,31 @@
+# Python bytecode and test output
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Editor, operating system and temporary files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+*.tmp
+*.log
+outputs/predictions/
+
+# Local authoring scratch
+.task-temp/
+
+# Accidental nested GitHub Desktop repository created during initial setup
+/Network_Anamoly_Instrusion_Detection_System/
